@@ -1,4 +1,8 @@
 <?php 
+/**
+ * Framework utilizado:
+ * Bootstrap 5 — https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css
+ */
 include 'layout.php'; 
 include 'conexao.php'; 
 
@@ -19,6 +23,7 @@ $tarefas = $smt->fetchAll();
 
 <table class="table table-striped table-bordered bg-white">
     <thead class="table-dark">
+        
         <tr>
             <th>Título</th>
             <th>Status</th>

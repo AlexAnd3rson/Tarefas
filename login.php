@@ -1,7 +1,6 @@
 <?php
 include 'layout.php';
 include 'conexao.php';
-session_start();
 $erro = "";
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
